@@ -1,0 +1,35 @@
+{
+  "anthropic_api_key": "your-api-key-here",
+  "dashboard": {
+    "port": 8080,
+    "host": "localhost",
+    "auto_open": true
+  },
+  "tracking": {
+    "update_interval": 60,
+    "database_path": "usage.db",
+    "log_level": "INFO"
+  },
+  "alerts": {
+    "daily_cost_threshold": 10.00,
+    "hourly_tokens_threshold": 100000,
+    "context_usage_threshold": 80
+  },
+  "optimization": {
+    "suggest_model_switches": true,
+    "track_context_efficiency": true,
+    "monitor_cost_trends": true
+  },
+  "integrations": {
+    "openclaw": {
+      "enabled": false,
+      "api_url": "http://localhost:18789",
+      "poll_interval": 30
+    },
+    "webhook": {
+      "enabled": false,
+      "url": "https://your-webhook-url.com/usage",
+      "secret": "optional-webhook-secret"
+    }
+  }
+}
