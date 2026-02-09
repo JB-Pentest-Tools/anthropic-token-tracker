@@ -1,5 +1,8 @@
 # Anthropic Token Tracker
 
+🚀 **LIVE DEPLOYMENT**: http://192.168.1.138:8082 (JB-Pentest-Tools Infrastructure)
+
+
 **Monitor and optimize your Anthropic API usage across models and sessions.**
 
 ## Features
@@ -20,9 +23,9 @@ pip install -r requirements.txt
 export ANTHROPIC_API_KEY="your-key-here"
 
 # Start the dashboard
-python dashboard_server.py
+python3 dashboard_server.py
 
-# Open browser to http://localhost:8080
+# Open browser to http://192.168.1.138:8082
 ```
 
 ## Components
@@ -101,7 +104,7 @@ The tracker can integrate with OpenClaw to monitor usage:
 "tools": {
   "usage_tracking": {
     "enabled": true,
-    "tracker_url": "http://localhost:8080/api/track"
+    "tracker_url": "http://192.168.1.138:8082/api/track"
   }
 }
 ```
